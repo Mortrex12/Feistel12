@@ -13,12 +13,15 @@ To encrypt, the program asks for the **plain text** and the **encryption key** a
 the **plain text**. It can also print all 4 rounds in binary, which helps when you demonstrate
 and explain the code.
 
-## تشغيل سريع
-1. شغّل `build.bat`، وهو يسوي `FeistelCipher.exe` و `RunTests.exe`.
-2. شغّل `FeistelCipher.exe`. فيه خيار للتشفير، وخيار لفك التشفير، وعرض بلوك واحد جولة بجولة، وشرح للخوارزمية، واختبارات.
-3. `RunTests.exe` يشغّل كل الاختبارات. ونفس الاختبارات موجودة داخل البرنامج (الخيار 5).
+## Quick start
+1. Run `build.bat`. It creates `FeistelCipher.exe` and `RunTests.exe`.
+2. Run `FeistelCipher.exe`. The menu has options to encrypt, decrypt, show a single block
+   round by round, explain the algorithm, and run the self-tests.
+3. `RunTests.exe` runs all the tests. The same tests can be run from inside the program
+   (option 5).
 
-البرنامج مبني بـ `-static` فيشتغل على أي جهاز ويندوز بدون تثبيت شي.
+The program is built with `-static`, so the .exe runs on any Windows PC without installing
+anything.
 
 ## Build & run
 
